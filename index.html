@@ -7,78 +7,35 @@
 <meta name="description" content="부산 바다에서, 누구나 요트를 시작할 수 있습니다. 요트 체험, 세일링 교실, 회원 항해, 단체 승선 안내와 신청.">
 <meta property="og:title" content="코리아 챌린지 요트 클럽 | 부산 바다에서 시작하는 요트">
 <meta property="og:description" content="부산 바다에서, 누구나 요트를 시작할 수 있습니다. 요트 체험, 세일링 교실, 회원 항해, 단체 승선 안내와 신청.">
-<meta property="og:image" content="images/hero-1.jpg">
+<meta property="og:image" content="images/home-hero.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23183545'/%3E%3Cpath d='M19 7v22H8c2-9 6-17 11-22z' fill='%23fff'/%3E%3Cpath d='M22 13c5 5 9 10 10 16H22z' fill='%23C58A5A'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&family=Noto+Serif+KR:wght@600&display=swap">
+<link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="home">
+<body>
 <a class="skip" href="#main">본문 바로가기</a>
-<header id="header"></header>
+<header>
+<div class="top"><div class="in">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#183545" d="M21 2C16 12 10 22 3 30h18z"/><path fill="#93592f" d="M23 10c6 6 10 13 12 20H23z"/><path fill="#183545" d="M2 32.5h36c-2 3.5-5 5.5-9 5.5H11c-4 0-7-2-9-5.5z"/></svg><span><b>코리아 챌린지 요트 클럽</b><small lang="en">KOREA CHALLENGE YACHT CLUB</small></span></a>
+<div class="util"><button class="wide" type="button" data-soon="로그인">로그인</button><a class="wide" href="program-member.html">회원 안내</a><button class="all" type="button" id="open-menu" aria-haspopup="dialog">☰ 전체메뉴</button></div>
+</div></div>
+<nav class="gnb" aria-label="주 메뉴"><div class="in"><a href="about.html">클럽 소개</a><a href="programs.html">해양스포츠</a><a href="program-sailing.html">요트 교육·면허</a><button type="button" data-soon="승마">승마</button><button type="button" data-soon="양궁">양궁</button><button type="button" data-soon="캠핑">캠핑</button><button type="button" data-soon="힐링·휴양">힐링·휴양</button><a href="news.html">커뮤니티</a><a class="book" href="apply.html">예약하기</a></div></nav>
+</header>
 <main id="main" tabindex="-1">
-<section class="hero" aria-label="주요 프로그램">
-<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">코리아 챌린지 요트 클럽, 부산 바다에서 누구나 요트를 시작할 수 있습니다</h1>
-<div class="slide on"><img src="images/hero-1.jpg" alt="햇살 비치는 항구에서 요트 갑판에 앉은 사람들" style="--pos:center 60%;--pos-m:27% center">
-<div class="wrap"><div class="slide-text"><span class="badge" lang="en">EXPERIENCE</span><h2><span>부산 바다 위,</span> <span>첫 항해</span></h2><p>처음이어도 괜찮습니다. 강사와 함께 타는 요트 체험</p>
-<div class="btns"><a class="btn btn-fill" href="apply.html?program=experience">체험 신청하기</a><a class="btn btn-ghost" href="program-experience.html">프로그램 보기</a></div></div></div></div>
-<div class="slide"><img src="images/hero-2.jpg" alt="연두색 돛을 단 소형 요트를 두 사람이 조종하는 모습" style="--pos:45% center;--pos-m:42% center" fetchpriority="low">
-<div class="wrap"><div class="slide-text"><span class="badge" lang="en">SAILING CLASS</span><h2><span>돛을 다루는 법부터</span> <span>차근차근</span></h2><p>입문부터 자격 준비까지 단계별 세일링 교실</p>
-<div class="btns"><a class="btn btn-fill" href="apply.html?program=sailing">교육 신청하기</a><a class="btn btn-ghost" href="program-sailing.html">프로그램 보기</a></div></div></div></div>
-<div class="slide"><img src="images/hero-3.jpg" alt="노을 지는 바다를 가르며 달리는 요트 갑판" style="--pos:60% center;--pos-m:62% center" fetchpriority="low">
-<div class="wrap"><div class="slide-text"><span class="badge" lang="en">VOYAGE</span><h2><span>회원과 함께</span> <span>더 먼 바다로</span></h2><p>정기 항해와 대회에 함께하는 클럽 회원</p>
-<div class="btns"><a class="btn btn-fill" href="apply.html#contact">문의하기</a><a class="btn btn-ghost" href="program-member.html">프로그램 보기</a></div></div></div></div>
-<div class="hero-ctrl"><div class="wrap"><div class="tabs-box">
-<div role="tablist" aria-label="사진 선택" style="display:flex"><button type="button" role="tab" aria-selected="true">01 체험</button><button type="button" role="tab" aria-selected="false">02 교육</button><button type="button" role="tab" aria-selected="false">03 항해</button></div>
-<button type="button" id="hero-pause" aria-label="자동 넘김 일시정지"></button>
-</div></div></div>
+<section class="hero">
+<img src="images/home-hero.jpg" alt="광안대교를 배경으로 부산 앞바다를 달리는 흰색 요트" fetchpriority="high">
+<div class="in">
+<div class="copy"><p>부산 남천동 · 해양스포츠와 레저</p><h1>부산 앞바다에서<br>첫 세일링을 시작하세요</h1></div>
+<div class="btns"><a href="schedule.html">일정 및 신청 <span aria-hidden="true">→</span></a><a href="program-sailing.html">요트 학교 둘러보기</a></div>
+</div>
 </section>
-
-<section class="next" aria-label="다음 일정"><div class="wrap"><div class="next-card" id="next-bar"><div class="next-body"><small>다음 일정</small><strong>새 일정은 곧 안내합니다</strong></div><a class="btn btn-fill" href="apply.html">신청하기</a></div></div></section>
-
-<section class="sec"><div class="wrap">
-<div class="sec-head reveal "><span class="eyebrow" lang="en">PROGRAM</span><h2 class="sec-title">나에게 맞는 <em>프로그램</em></h2><p class="sec-desc">처음 타 보는 분부터 회원까지, 네 가지 길이 있습니다.</p></div>
-<div class="cards" data-cards="all"></div>
-</div></section>
-
-<section class="sec gray"><div class="wrap split">
-<div class="photo r32 reveal"><img src="images/about.jpg" alt="하늘에서 내려다본 부산 광안대교와 바다" loading="lazy"></div>
-<div class="reveal"><span class="eyebrow" lang="en">ABOUT</span><h2 class="sec-title">부산 바다와 함께한 <em><span data-fill="about.years" data-blank="○○"></span>년</em></h2>
-<p class="sec-desc" data-fill="about.intro" data-blank='코리아 챌린지 요트 클럽은 부산 바다에서 누구나 요트를 시작할 수 있도록 돕습니다. <mark class="todo">클럽 소개 2~3문장 입력 필요</mark>'></p>
-<dl class="stats" style="display:grid">
-<div style="display:flex;flex-direction:column-reverse"><dt>창립 연도</dt><dd data-fill="about.founded" data-blank="○○○○"></dd></div>
-<div style="display:flex;flex-direction:column-reverse"><dt>회원 수</dt><dd data-fill="about.members" data-blank="○○"></dd></div>
-<div style="display:flex;flex-direction:column-reverse"><dt>보유 요트</dt><dd data-fill="about.boats" data-blank="○○"></dd></div>
-</dl>
-<a class="btn btn-line" href="about.html">클럽 소개 보기 <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
-</div></section>
-
-<section class="sec navy on-dark"><div class="wrap">
-<div class="sec-head reveal "><span class="eyebrow" lang="en">VIDEO</span><h2 class="sec-title">바다 위의 <em>기록</em></h2><p class="sec-desc">클럽의 항해와 행사를 영상으로 만나 보세요.</p></div>
-<div class="video-layout reveal"><div class="video-main" id="video-main"></div><div class="video-list" id="video-list"></div></div>
-<div class="strip-head"><h3>바다에서 담은 순간</h3><div class="arrows"><button type="button" class="arrow" data-strip="-1" aria-label="이전 사진 보기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="arrow" data-strip="1" aria-label="다음 사진 보기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
-<div class="strip" data-gallery></div>
-<div class="center-btn"><a class="btn btn-ghost" href="media.html">영상 더 보기 <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
-</div></section>
-
-<section class="sec"><div class="wrap two-col">
-<div class="reveal"><div class="col-head"><h2>공지사항</h2><a class="more" href="news.html">더 보기 <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div><ul class="news-list" id="news-home"></ul></div>
-<div class="reveal"><div class="col-head"><h2>다가오는 행사</h2><a class="more" href="schedule.html">전체 일정 <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div><ul class="event-list" id="events-home"></ul></div>
-</div></section>
-
-<section class="sky band" style="background:var(--sky)"><div class="wrap">
-<h2 class="sec-title reveal">신청은 3단계면 끝납니다</h2>
-<ol class="steps3 reveal">
-<li><span class="num">1</span><h3>프로그램 선택</h3><p>나에게 맞는 프로그램을 고릅니다.</p></li>
-<li class="arr" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></li>
-<li><span class="num">2</span><h3>신청서 작성</h3><p>이름과 연락처, 희망 날짜를 적습니다.</p></li>
-<li class="arr" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></li>
-<li><span class="num">3</span><h3>확인 연락</h3><p><span data-fill="apply.replyDays" data-blank='<mark class="todo">○</mark>'></span>일 안에 연락드립니다.</p></li>
-</ol>
-<div class="btns"><a class="btn btn-fill" href="apply.html#form">신청하기</a><a class="btn btn-line" href="apply.html#contact" data-tel>전화 문의</a></div>
-</div></section>
+<nav class="quick" aria-label="바로가기"><div class="in"><ul><li><a href="program-sailing.html"><b>요트 교육·면허</b><i aria-hidden="true">↗</i><span>교육 과정과 시험 일정</span></a></li><li><a href="#camps"><b>지역별 캠프</b><i aria-hidden="true">↗</i><span>부산부터 일본까지</span></a></li><li><a href="schedule.html#events"><b>이벤트</b><i aria-hidden="true">↗</i><span>요트 대회와 전시</span></a></li><li><a href="about.html#location"><b>찾아오시는 길</b><i aria-hidden="true">↗</i><span>클럽 위치와 교통 안내</span></a></li></ul></div></nav>
+<section class="camps" id="camps"><div class="in"><h2>지역별 캠프 찾기</h2><ul><li><button type="button" data-soon="부산 남천동 캠프">부산 남천동</button></li><li><button type="button" data-soon="거제 남부면 캠프">거제 남부면</button></li><li><button type="button" data-soon="거제 둔덕면 캠프">거제 둔덕면</button></li><li><button type="button" data-soon="고성 해양센터 캠프">고성 해양센터</button></li><li><button type="button" data-soon="사천 캠프">사천</button></li><li><button type="button" data-soon="남해 창선면 캠프">남해 창선면</button></li><li><button type="button" data-soon="의령 의령읍 캠프">의령 의령읍</button></li><li><button type="button" data-soon="일본 대마도 캠프">일본 대마도</button></li><li><button type="button" data-soon="일본 후쿠오카 캠프">일본 후쿠오카</button></li></ul></div></section>
 </main>
-<footer id="footer"></footer>
-<script src="config.js"></script>
-<script src="js/app.js"></script>
+<footer class="foot"><div class="in"><span>코리아 챌린지 요트 클럽</span><span aria-hidden="true">|</span><a href="privacy.html">개인정보처리방침</a></div></footer>
+<dialog class="all-menu" aria-label="전체메뉴"><button class="close" type="button" aria-label="메뉴 닫기">×</button><ul><li><a href="about.html">클럽 소개</a></li><li><a href="programs.html">해양스포츠</a></li><li><a href="program-sailing.html">요트 교육·면허</a></li><li><button type="button" data-soon="승마">승마</button></li><li><button type="button" data-soon="양궁">양궁</button></li><li><button type="button" data-soon="캠핑">캠핑</button></li><li><button type="button" data-soon="힐링·휴양">힐링·휴양</button></li><li><a href="news.html">커뮤니티</a></li><li><a href="schedule.html">일정·행사</a></li><li><a href="media.html">영상·작품</a></li><li><a href="program-member.html">회원 안내</a></li><li><a href="apply.html">예약하기</a></li></ul></dialog>
+<div class="toast" role="status"></div>
+<script src="js/home.js"></script>
 </body>
 </html>

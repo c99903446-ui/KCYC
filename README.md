@@ -1,4 +1,4 @@
-# 부산요트클럽 홈페이지
+# 코리아 챌린지 요트 클럽 홈페이지
 
 `index.html`을 더블클릭하면 바로 볼 수 있습니다. 글은 대부분 `config.js` 한 파일에서 고칩니다.
 
@@ -55,7 +55,7 @@
 
 | 파일 이름 | 쓰이는 곳 | 비율 |
 | --- | --- | --- |
-| hero-1 ~ hero-3.jpg | 메인 첫 화면 (체험·교육·항해) | 16:9 |
+| home-hero.jpg | 메인 첫 화면 (첫 화면 글은 `index.html`에서 수정) | 약 3:1 |
 | program-experience-1 ~ 3.jpg | 요트 체험 | 4:3 |
 | program-sailing-1 ~ 3.jpg | 세일링 교실 | 4:3 |
 | program-member-1 ~ 3.jpg | 회원 항해 | 4:3 |

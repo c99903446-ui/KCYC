@@ -38,6 +38,14 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--navy);min-height:44px;letter-spacing:-.02em;white-space:nowrap}
 .logo svg{width:36px;height:36px;flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1.2}
+.logo-en{font-size:10px;font-weight:700;letter-spacing:.12em;color:#93592f}
+.logo .logo-ko{color:#183545}
+.logo .sail-main{fill:#183545}
+.logo .sail-jib{fill:#93592f}
+.footer .logo .logo-ko,.footer .logo .sail-main{color:#fff;fill:#fff}
+.footer .logo .logo-en{color:#d9a878}
+.footer .logo .sail-jib{fill:#c58a5a}
 .gnb>ul{display:flex;gap:40px}
 .gnb>ul>li{position:relative}
 .gnb>ul>li>a{display:flex;align-items:center;height:var(--header);font-weight:600;position:relative;white-space:nowrap}
@@ -352,10 +360,19 @@ dialog.modal::backdrop{background:rgba(0,0,0,.85)}
 @media (max-width:560px){
   .cards,.cards.two,.cards.three{grid-template-columns:1fr}
 }
-@media (max-width:370px){
-  .header .logo{font-size:17px;gap:6px}
+@media (max-width:440px){
+  .header .logo,.mobile-menu .logo{font-size:15px;gap:6px}
+  .logo-en{font-size:8px;letter-spacing:.06em}
   .header .logo svg{width:28px;height:28px}
   .header-actions .btn{padding:0 14px;font-size:15px}
+}
+@media (max-width:340px){
+  .header .wrap{gap:8px;padding-left:12px;padding-right:12px}
+  .header .logo,.mobile-menu .logo{font-size:13px}
+  .header .logo svg{width:24px;height:24px}
+  .logo-en{font-size:6.5px;letter-spacing:.02em}
+  .header-actions{gap:4px}
+  .header-actions .btn{padding:0 10px;font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

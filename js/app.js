@@ -31,7 +31,7 @@
     insta: '<rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>'
   };
   function icon(n) { return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">' + P[n] + "</svg>"; }
-  var LOGO = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M19 4v23H6C8.500 17 13 9.500 19 4z" fill="#1767B0"/><path d="M22 10c6 5 10 11 11 17H22z" fill="#FFD24A"/><path d="M4 31c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg>';
+  var LOGO = '<svg viewBox="0 0 40 40" aria-hidden="true"><path class="sail-main" d="M21 2C16 12 10 22 3 30h18z"/><path class="sail-jib" d="M23 10c6 6 10 13 12 20H23z"/><path class="sail-main" d="M2 32.500h36c-2 3.500-5 5.500-9 5.500H11c-4 0-7-2-9-5.500z"/></svg>';
 
   /* ---------- 공통: 상단 메뉴 / 하단 / 떠 있는 버튼 ---------- */
   var MENU = [
@@ -51,7 +51,7 @@
       return '<li><a href="' + m[2] + '"' + (page === m[0] ? ' aria-current="page"' : "") + ">" + m[1] + "</a>" + sub + "</li>";
     }).join("") + "</ul>";
   }
-  var logo = '<a class="logo" href="index.html">' + LOGO + "부산요트클럽</a>";
+  var logo = '<a class="logo" href="index.html">' + LOGO + '<span class="logo-text"><span class="logo-ko">코리아 챌린지 요트 클럽</span><span class="logo-en" lang="en">KOREA CHALLENGE YACHT CLUB</span></span></a>';
 
   var header = $("#header");
   header.className = "header";
@@ -87,7 +87,7 @@
   footer.innerHTML = '<div class="wrap"><div class="footer-top"><a href="privacy.html">개인정보처리방침</a><div class="sns">' +
     sns(C.youtube, "유튜브", "youtube") + sns(C.instagram, "인스타그램", "insta") + sns(C.kakao, "카카오톡 채널", "chat") +
     "</div></div>" + logo + "<address>주소 " + val(C.address) + "<br>전화 " + val(C.phone) + " &nbsp; 이메일 " + val(C.email) +
-    "<br>© 부산요트클럽</address></div>";
+    "<br>© 코리아 챌린지 요트 클럽</address></div>";
 
   var fl = document.createElement("div");
   fl.className = "float";
@@ -381,7 +381,7 @@
   var hist = $("#history");
   if (hist) hist.innerHTML = S.about.history.map(function (h) { return "<li><strong>" + val(h[0], "○○○○년") + "</strong><span>" + val(h[1]) + "</span></li>"; }).join("");
   var map = $("#map");
-  if (map) map.innerHTML = C.mapEmbed ? '<iframe class="map" src="' + esc(C.mapEmbed) + '" title="부산요트클럽 위치 지도" loading="lazy"></iframe>'
+  if (map) map.innerHTML = C.mapEmbed ? '<iframe class="map" src="' + esc(C.mapEmbed) + '" title="코리아 챌린지 요트 클럽 위치 지도" loading="lazy"></iframe>'
     : '<div class="map ph">지도 21:9 · 클럽 위치 (네이버 지도·카카오맵 퍼가기 주소를 config.js에 입력)</div>';
 
   /* ---------- 신청 페이지 ---------- */
